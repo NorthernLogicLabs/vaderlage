@@ -24,4 +24,8 @@ Run `npm test`, `npm run typecheck`, `npm run lint` and `npm run build` from the
 - Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), displayed with Leaflet. Third-party notices are retained with the source.
 - Built with AI assistance for implementation, debugging, test design and documentation. Project direction, feature choices and hands-on review were led by the project owner.
 
-Väderläge is an independent project. The upstream data and third-party components retain their respective terms.
+## Licence
+
+The original Väderläge code and documentation are available under the [MIT Licence](LICENSE). Copyright (c) 2026 Northern Logic Labs.
+
+Third-party software, map tiles and datasets retain their own licences. Preserve the accompanying notices when redistributing them. The [SMHI conditions](https://www.smhi.se/data/om-smhis-data/villkor-for-anvandning) require attribution and prohibit altering official impact-based warnings and messages. The adapted GeoNames place catalogue is covered by [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
