@@ -1,0 +1,236 @@
+[
+  {
+    "id": 1,
+    "sv": "Stockholms län",
+    "en": "Stockholm County",
+    "code": "SWE_COUNTIES"
+  },
+  {
+    "id": 3,
+    "sv": "Uppsala län",
+    "en": "Uppsala County",
+    "code": "SWE_COUNTIES"
+  },
+  {
+    "id": 4,
+    "sv": "Södermanlands län",
+    "en": "Södermanland County",
+    "code": "SWE_COUNTIES"
+  },
+  {
+    "id": 5,
+    "sv": "Östergötlands län",
+    "en": "Östergötland County",
+    "code": "SWE_COUNTIES"
+  },
+  {
+    "id": 6,
+    "sv": "Jönköpings län",
+    "en": "Jönköping County",
+    "code": "SWE_COUNTIES"
+  },
+  {
+    "id": 7,
+    "sv": "Kronobergs län",
+    "en": "Kronoberg County",
+    "code": "SWE_COUNTIES"
+  },
+  {
+    "id": 8,
+    "sv": "Kalmar län",
+    "en": "Kalmar County",
+    "code": "SWE_COUNTIES"
+  },
+  {
+    "id": 9,
+    "sv": "Gotlands län",
+    "en": "Gotland County",
+    "code": "SWE_COUNTIES"
+  },
+  {
+    "id": 10,
+    "sv": "Blekinge län",
+    "en": "Blekinge County",
+    "code": "SWE_COUNTIES"
+  },
+  {
+    "id": 12,
+    "sv": "Skåne län",
+    "en": "Skåne County",
+    "code": "SWE_COUNTIES"
+  },
+  {
+    "id": 13,
+    "sv": "Hallands län",
+    "en": "Halland County",
+    "code": "SWE_COUNTIES"
+  },
+  {
+    "id": 14,
+    "sv": "Västra Götalands län",
+    "en": "Västra Götaland County",
+    "code": "SWE_COUNTIES"
+  },
+  {
+    "id": 17,
+    "sv": "Värmlands län",
+    "en": "Värmland County",
+    "code": "SWE_COUNTIES"
+  },
+  {
+    "id": 18,
+    "sv": "Örebro län",
+    "en": "Örebro County",
+    "code": "SWE_COUNTIES"
+  },
+  {
+    "id": 19,
+    "sv": "Västmanlands län",
+    "en": "Västmanland County",
+    "code": "SWE_COUNTIES"
+  },
+  {
+    "id": 20,
+    "sv": "Dalarnas län",
+    "en": "Dalarna County",
+    "code": "SWE_COUNTIES"
+  },
+  {
+    "id": 21,
+    "sv": "Gävleborgs län",
+    "en": "Gävleborg County",
+    "code": "SWE_COUNTIES"
+  },
+  {
+    "id": 22,
+    "sv": "Västernorrlands län",
+    "en": "Vasternorrlands lan",
+    "code": "SWE_COUNTIES"
+  },
+  {
+    "id": 23,
+    "sv": "Jämtlands län",
+    "en": "Jämtland County",
+    "code": "SWE_COUNTIES"
+  },
+  {
+    "id": 24,
+    "sv": "Västerbottens län",
+    "en": "Västerbotten County",
+    "code": "SWE_COUNTIES"
+  },
+  {
+    "id": 25,
+    "sv": "Norrbottens län",
+    "en": "Norrbotten County",
+    "code": "SWE_COUNTIES"
+  },
+  {
+    "id": 41,
+    "sv": "Bottenviken",
+    "en": "Bay of Bothnia",
+    "code": "SWE_SEA_DISTRICTS"
+  },
+  {
+    "id": 42,
+    "sv": "Norra Kvarken",
+    "en": "The Quark",
+    "code": "SWE_SEA_DISTRICTS"
+  },
+  {
+    "id": 43,
+    "sv": "Norra Bottenhavet",
+    "en": "Northern Sea of Bothnia",
+    "code": "SWE_SEA_DISTRICTS"
+  },
+  {
+    "id": 44,
+    "sv": "Södra Bottenhavet",
+    "en": "Southern Sea of Bothnia",
+    "code": "SWE_SEA_DISTRICTS"
+  },
+  {
+    "id": 45,
+    "sv": "Ålands hav",
+    "en": "Sea of Aaland",
+    "code": "SWE_SEA_DISTRICTS"
+  },
+  {
+    "id": 46,
+    "sv": "Skärgårdshavet",
+    "en": "Archipelago Sea",
+    "code": "SWE_SEA_DISTRICTS"
+  },
+  {
+    "id": 47,
+    "sv": "Finska Viken",
+    "en": "Gulf of Finland",
+    "code": "SWE_SEA_DISTRICTS"
+  },
+  {
+    "id": 48,
+    "sv": "Norra Östersjön",
+    "en": "Northern Baltic",
+    "code": "SWE_SEA_DISTRICTS"
+  },
+  {
+    "id": 49,
+    "sv": "Mellersta Östersjön",
+    "en": "Central Baltic",
+    "code": "SWE_SEA_DISTRICTS"
+  },
+  {
+    "id": 50,
+    "sv": "Rigabukten",
+    "en": "Gulf of Riga",
+    "code": "SWE_SEA_DISTRICTS"
+  },
+  {
+    "id": 51,
+    "sv": "Sydöstra Östersjön",
+    "en": "Southeastern Baltic",
+    "code": "SWE_SEA_DISTRICTS"
+  },
+  {
+    "id": 52,
+    "sv": "Södra Östersjön",
+    "en": "Southern Baltic",
+    "code": "SWE_SEA_DISTRICTS"
+  },
+  {
+    "id": 53,
+    "sv": "Sydvästra Östersjön",
+    "en": "Western Baltic",
+    "code": "SWE_SEA_DISTRICTS"
+  },
+  {
+    "id": 54,
+    "sv": "Bälten",
+    "en": "The Belts",
+    "code": "SWE_SEA_DISTRICTS"
+  },
+  {
+    "id": 55,
+    "sv": "Öresund",
+    "en": "The Sound",
+    "code": "SWE_SEA_DISTRICTS"
+  },
+  {
+    "id": 56,
+    "sv": "Kattegatt",
+    "en": "Kattegat",
+    "code": "SWE_SEA_DISTRICTS"
+  },
+  {
+    "id": 57,
+    "sv": "Skagerrak",
+    "en": "Skagerrak",
+    "code": "SWE_SEA_DISTRICTS"
+  },
+  {
+    "id": 58,
+    "sv": "Vänern",
+    "en": "Lake Vaenern",
+    "code": "SWE_SEA_DISTRICTS"
+  }
+]

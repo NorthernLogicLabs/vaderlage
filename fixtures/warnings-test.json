@@ -1,0 +1,1067 @@
+[
+  {
+    "id": 1,
+    "normalProbability": true,
+    "event": {
+      "sv": "Vind",
+      "en": "Wind",
+      "code": "WIND",
+      "mhoClassification": {
+        "sv": "Meteorologi",
+        "en": "Meteorology",
+        "code": "MET"
+      }
+    },
+    "descriptions": [],
+    "warningAreas": [
+      {
+        "id": 1,
+        "approximateStart": "2021-09-16T08:00:00.000Z",
+        "approximateEnd": "2021-09-20T08:00:00.000Z",
+        "published": "2021-09-16T08:47:36.540Z",
+        "normalProbability": true,
+        "areaName": {
+          "sv": "TEST Västra Götalands län",
+          "en": "TEST Västra Götaland County"
+        },
+        "warningLevel": { "sv": "Gul", "en": "Yellow", "code": "YELLOW" },
+        "eventDescription": { "sv": "Vind", "en": "Wind", "code": "WIND" },
+        "affectedAreas": [
+          {
+            "id": 14,
+            "sv": "Västra Götalands län",
+            "en": "Västra Götaland County"
+          }
+        ],
+        "descriptions": [
+          {
+            "title": {
+              "sv": "Händelsebeskrivning",
+              "en": "Description of incident",
+              "code": "INCIDENT"
+            },
+            "text": {
+              "sv": "TESTMEDDELANDE Under torsdagen väntas tilltagande västlig vind med byvindar upp till stormstyrka som bland annat medför risk för nedfallna träd, begränsad framkomlighet i trafiken och risk för flygande föremål. Vinden avtar västerifrån under kvällen.",
+              "en": "TEST PLEASE DISREGARD During Thursday, increasing westerly winds with village winds up to storm strength are expected, which among other things entails a risk of fallen trees, limited passability in traffic and a risk of flying objects. The wind decreases from the west during the evening."
+            }
+          },
+          {
+            "title": {
+              "sv": "Hur kan det påverka mig",
+              "en": "What to expect",
+              "code": "AFFECT"
+            },
+            "text": {
+              "sv": "TEST Begränsad framkomlighet på vägar på grund av nedfallna träd.\nRisk för förseningar inom buss-, tåg-, flyg- och färjetrafiken samt inställda avgångar.\nOmråden med luftburna elledningar kan påverkas och ge störningar i el- och teleförsörjningen.\nLösa föremål och tillfälliga konstruktioner riskerar att förflyttas eller skadas.\nVissa skador på skog (hyggeskanter och nygallrad skog). Enstaka träd eller grenar ramlar ner.",
+              "en": "TEST Risk for road blockages due to fallen trees.\nRisk of delays in bus-, train-, air- and ferry traffic as well as canceled departures.\nAreas with overground power lines can be affected and cause disturbances in the electricity- and telecommunications supply.\nLoose objects and temporary constructions are at risk of being moved or damaged.\nSome damage to forest (felling edges and newly thinned forest). Single trees or branches may fall down."
+            }
+          },
+          {
+            "title": { "sv": "Var", "en": "Where", "code": "WHERE" },
+            "text": {
+              "sv": "TEST Hallands län, Skåne län, Kronobergs län, Blekinge län och Kalmar län, inklusive Öland.",
+              "en": "TEST Halland County, Skåne County, Kronoberg County, Blekinge County and Kalmar County, including Öland."
+            }
+          },
+          {
+            "title": {
+              "sv": "Vad händer",
+              "en": "What happens",
+              "code": "HAPPENS"
+            },
+            "text": {
+              "sv": "TEST I samband med ett lågtryck som passerar österut kommer vinden under förmiddagen att öka västerifrån och byvinden väntas nå stormstyrka på många platser. I Halland och Skåne nås kulmen mitt på dagen. I Kronobergs län, Kalmar län och Blekinge län nås kulmen något senare på eftermiddagen. Under kvällen avtar vinden snabbt västerifrån.",
+              "en": "TEST In connection with a low pressure that passes to the east, the wind will increase from the west during the morning and the village wind is expected to reach storm strength in many places. In Halland and Skåne, the peak is reached in the middle of the day. In Kronoberg County, Kalmar County and Blekinge County, the peak is reached somewhat later in the afternoon. During the evening the wind decreases rapidly from the west."
+            }
+          },
+          {
+            "title": {
+              "sv": "Kommentar",
+              "en": "Comments",
+              "code": "COMMENTS"
+            },
+            "text": {
+              "sv": "TEST Lågtryckets exakta utveckling är fortfarande svårbedömd. Små förändringar i lågtryckets bana och utveckling kan få stor påverkan på var det blir som blåsigast och hur blåsigt det blir.",
+              "en": "TEST The exact development of low pressure is still difficult to assess. Small changes in the trajectory and development of low pressure can have a major impact on where it becomes most windy and how windy it becomes."
+            }
+          }
+        ],
+        "area": {
+          "type": "Feature",
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [12.44751, 57.762799],
+                [13.161621, 57.809651],
+                [12.744141, 58.019737],
+                [12.44751, 57.762799]
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": 2,
+        "approximateStart": "2021-09-16T08:00:00.000Z",
+        "approximateEnd": "2021-09-20T08:00:00.000Z",
+        "published": "2021-09-16T08:47:36.540Z",
+        "normalProbability": true,
+        "areaName": {
+          "sv": "TEST Jönköpings län, Kronobergs län, Hallands län",
+          "en": "TEST Jönköping County, Kronoberg County, Halland County"
+        },
+        "warningLevel": { "sv": "Gul", "en": "Yellow", "code": "YELLOW" },
+        "eventDescription": { "sv": "Vind", "en": "Wind", "code": "WIND" },
+        "affectedAreas": [
+          { "id": 6, "sv": "Jönköpings län", "en": "Jönköping County" },
+          { "id": 7, "sv": "Kronobergs län", "en": "Kronoberg County" },
+          { "id": 13, "sv": "Hallands län", "en": "Halland County" }
+        ],
+        "descriptions": [
+          {
+            "title": {
+              "sv": "Händelsebeskrivning",
+              "en": "Description of incident",
+              "code": "INCIDENT"
+            },
+            "text": {
+              "sv": "TESTMEDDELANDE Under torsdagen väntas tilltagande västlig vind med byvindar upp till orkanstyrka som bland annat medför risk för nedfallna träd med risk för mycket begränsad framkomlighet på vägar och risk för flygande föremål. Vinden avtar västerifrån under kvällen.",
+              "en": "TEST ANNOUNCEMENT During Thursday, increasing westerly winds and the wind gust is expected to reach hurricane strength, which among other things entails a risk of fallen trees, limited passability in traffic and a risk of flying objects. The wind decreases from the west during the evening."
+            }
+          },
+          {
+            "title": {
+              "sv": "Hur kan det påverka mig",
+              "en": "What to expect",
+              "code": "AFFECT"
+            },
+            "text": {
+              "sv": "TEST Begränsad framkomlighet på vägar på grund av nedfallna träd.\nRisk för förseningar inom buss-, tåg-, flyg- och färjetrafiken samt inställda avgångar.\nOmråden med luftburna elledningar kan påverkas och ge störningar i el- och teleförsörjningen.\nLösa föremål och tillfälliga konstruktioner riskerar att förflyttas eller skadas.\nVissa skador på skog (hyggeskanter och nygallrad skog). Enstaka träd eller grenar ramlar ner.",
+              "en": "TEST Risk for road blockages due to fallen trees.\nRisk of delays in bus-, train-, air- and ferry traffic as well as canceled departures.\nAreas with overground power lines can be affected and cause disturbances in the electricity- and telecommunications supply.\nLoose objects and temporary constructions are at risk of being moved or damaged.\nSome damage to forest (felling edges and newly thinned forest). Single trees or branches may fall down."
+            }
+          },
+          {
+            "title": { "sv": "Var", "en": "Where", "code": "WHERE" },
+            "text": {
+              "sv": "TEST I kustlandet från området kring Falkenberg vidare söderut till området kring Helsingborg.",
+              "en": "TEST In the coastal area from the area around Falkenberg further south to the area around Helsingborg."
+            }
+          },
+          {
+            "title": {
+              "sv": "Vad händer",
+              "en": "What happens",
+              "code": "HAPPENS"
+            },
+            "text": {
+              "sv": "TEST I samband med ett lågtryck som passerar österut kommer vinden under förmiddagen att öka västerifrån och byvinden väntas nå stormstyrka på många platser. I Halland och Skåne nås kulmen mitt på dagen. I Kronobergs län, Kalmar län och Blekinge län nås kulmen något senare på eftermiddagen och då kan det bli stormbyar även i dessa områden. Under kvällen avtar vinden snabbt västerifrån.",
+              "en": "TEST In connection with a low pressure that passes to the east, the wind will increase from the west during the morning and the village wind is expected to reach storm strength in many places. In Halland and Skåne, the peak is reached in the middle of the day. In Kronoberg County, Kalmar County and Blekinge County, the peak is reached somewhat later in the afternoon and then there may be storm surges in these areas as well. During the evening the wind decreases rapidly from the west."
+            }
+          },
+          {
+            "title": {
+              "sv": "Kommentar",
+              "en": "Comments",
+              "code": "COMMENTS"
+            },
+            "text": {
+              "sv": "TEST Lågtryckets exakta utveckling är fortfarande svårbedömd. Små förändringar i lågtryckets bana och utveckling kan få stor påverkan på var det blir som blåsigast och hur blåsigt det blir.",
+              "en": "TEST The exact development of low pressure is still difficult to assess. Small changes in the trajectory and development of low pressure can have a major impact on where it becomes most windy and how windy it becomes."
+            }
+          }
+        ],
+        "area": {
+          "type": "Feature",
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [13.007813, 56.920997],
+                [14.18335, 56.788845],
+                [14.029541, 57.42721],
+                [13.007813, 56.920997]
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": 3,
+        "approximateStart": "2021-09-16T08:00:00.000Z",
+        "approximateEnd": "2021-09-20T08:00:00.000Z",
+        "published": "2021-09-16T08:47:36.540Z",
+        "normalProbability": true,
+        "areaName": { "sv": "TEST Gotland", "en": "TEST Gotland" },
+        "warningLevel": { "sv": "Gul", "en": "Yellow", "code": "YELLOW" },
+        "eventDescription": { "sv": "Vind", "en": "Wind", "code": "WIND" },
+        "affectedAreas": [
+          { "id": 9, "sv": "Gotlands län", "en": "Gotland County" }
+        ],
+        "descriptions": [
+          {
+            "title": {
+              "sv": "Händelsebeskrivning",
+              "en": "Description of incident",
+              "code": "INCIDENT"
+            },
+            "text": {
+              "sv": "TESTMEDDELANDE Torsdag kväll tilltagande vind med byvindar upp till stormstyrka som bland annat medför risk för nedfallna träd, begränsad framkomlighet i trafiken och risk för flygande föremål. Vinden avtar natt till fredag.",
+              "en": "TEST PLEASE DISREGARD Thursday evening increasing wind with village winds up to storm strength which, among other things, entails a risk of fallen trees, limited passability in traffic and a risk of flying objects. The wind decreases night to Friday."
+            }
+          },
+          {
+            "title": {
+              "sv": "Hur kan det påverka mig",
+              "en": "What to expect",
+              "code": "AFFECT"
+            },
+            "text": {
+              "sv": "Begränsad framkomlighet på vägar på grund av nedfallna träd.\nRisk för förseningar inom buss-, tåg-, flyg- och färjetrafiken samt inställda avgångar.\nOmråden med luftburna elledningar kan påverkas och ge störningar i el- och teleförsörjningen.\nLösa föremål och tillfälliga konstruktioner riskerar att förflyttas eller skadas.\nVissa skador på skog (hyggeskanter och nygallrad skog). Enstaka träd eller grenar ramlar ner.",
+              "en": "Risk for road blockages due to fallen trees.\nRisk of delays in bus-, train-, air- and ferry traffic as well as canceled departures.\nAreas with overground power lines can be affected and cause disturbances in the electricity- and telecommunications supply.\nLoose objects and temporary constructions are at risk of being moved or damaged.\nSome damage to forest (felling edges and newly thinned forest). Single trees or branches may fall down."
+            }
+          },
+          {
+            "title": { "sv": "Var", "en": "Where", "code": "WHERE" },
+            "text": { "sv": "TEST Gotland", "en": "TEST Gotland" }
+          },
+          {
+            "title": {
+              "sv": "Vad händer",
+              "en": "What happens",
+              "code": "HAPPENS"
+            },
+            "text": {
+              "sv": "TEST I samband med ett lågtryck som passerar österut kommer vinden under kvällen att öka västerifrån och byvinden väntas nå stormstyrka på många platser. Kulmen väntas kring midnatt och därefter avtar vinden långsamt.",
+              "en": "TEST In connection with a low pressure that passes to the east, the wind will increase from the west during the evening and the village wind is expected to reach storm strength in many places. The peak is expected around midnight and then the wind slowly decreases."
+            }
+          },
+          {
+            "title": {
+              "sv": "Kommentar",
+              "en": "Comments",
+              "code": "COMMENTS"
+            },
+            "text": {
+              "sv": "TEST Lågtryckets exakta utveckling är fortfarande svårbedömd. Små förändringar i lågtryckets bana och utveckling kan få stor påverkan på var det blir som blåsigast och hur blåsigt det blir.",
+              "en": "TEST The exact development of low pressure is still difficult to assess. Small changes in the trajectory and development of low pressure can have a major impact on where it becomes most windy and how windy it becomes."
+            }
+          }
+        ],
+        "area": {
+          "type": "Feature",
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [18.292236, 57.397624],
+                [18.709717, 57.385783],
+                [18.4021, 57.568888],
+                [18.292236, 57.397624]
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "normalProbability": true,
+    "event": {
+      "sv": "Medelvind till havs",
+      "en": "Wind at sea",
+      "code": "WIND_SEA",
+      "mhoClassification": {
+        "sv": "Meteorologi",
+        "en": "Meteorology",
+        "code": "MET"
+      }
+    },
+    "descriptions": [],
+    "warningAreas": [
+      {
+        "id": 4,
+        "approximateStart": "2021-09-16T08:00:00.000Z",
+        "approximateEnd": "2021-09-17T08:00:00.000Z",
+        "published": "2021-09-16T08:56:12.662Z",
+        "normalProbability": true,
+        "areaName": { "sv": "TEST Kattegatt", "en": "TEST Kattegatt" },
+        "warningLevel": { "sv": "Gul", "en": "Yellow", "code": "YELLOW" },
+        "eventDescription": {
+          "sv": "Kuling 14-17 m/s",
+          "en": "Near gale 14-17 m/s",
+          "code": "GALE_LOW"
+        },
+        "affectedAreas": [{ "id": 56, "sv": "Kattegatt", "en": "Kattegat" }],
+        "descriptions": [
+          {
+            "title": {
+              "sv": "Händelsebeskrivning",
+              "en": "Description of incident",
+              "code": "INCIDENT"
+            },
+            "text": {
+              "sv": "TESTMEDDELANDE Från torsdag förmiddag till torsdag eftermiddag sydväst ca 15 m/s.",
+              "en": "TEST NOTICE From Thursday morning to Thursday afternoon southwest about 15 m / s."
+            }
+          },
+          {
+            "title": {
+              "sv": "Hur kan det påverka mig",
+              "en": "What to expect",
+              "code": "AFFECT"
+            },
+            "text": {
+              "sv": "TEST Problem för fritidsbåtar och små yrkesfartyg.",
+              "en": "TEST Problem for leisure boats and small commercial vessels."
+            }
+          },
+          {
+            "title": {
+              "sv": "Kommentar",
+              "en": "Comments",
+              "code": "COMMENTS"
+            },
+            "text": { "sv": "TEST", "en": "TEST" }
+          },
+          {
+            "title": { "sv": "Var", "en": "Where", "code": "WHERE" },
+            "text": {
+              "sv": "TEST Västra delen av Kattegatt",
+              "en": "TEST The western part of the Kattegat"
+            }
+          }
+        ],
+        "area": {
+          "type": "Feature",
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [11.052246, 56.909002],
+                [11.348877, 56.716566],
+                [11.447754, 57.010833],
+                [11.052246, 56.909002]
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "normalProbability": true,
+    "event": {
+      "sv": "Brandrisk",
+      "en": "Grass fire",
+      "code": "FIRE",
+      "mhoClassification": {
+        "sv": "Meteorologi",
+        "en": "Meteorology",
+        "code": "MET"
+      }
+    },
+    "descriptions": [],
+    "warningAreas": [
+      {
+        "id": 5,
+        "approximateStart": "2021-09-16T08:00:00.000Z",
+        "approximateEnd": "2021-09-18T14:00:00.000Z",
+        "published": "2021-09-20T08:58:12.173Z",
+        "normalProbability": true,
+        "areaName": {
+          "sv": "TEST Södermanlands län, Stockholms län, Uppsala län",
+          "en": "TEST Södermanland County, Stockholm County, Uppsala County"
+        },
+        "warningLevel": {
+          "sv": "Meddelande",
+          "en": "Message",
+          "code": "MESSAGE"
+        },
+        "eventDescription": {
+          "sv": "Risk för gräsbrand",
+          "en": "Grass fire",
+          "code": "GRASS_FIRE"
+        },
+        "affectedAreas": [
+          { "id": 4, "sv": "Södermanlands län", "en": "Södermanland County" },
+          { "id": 1, "sv": "Stockholms län", "en": "Stockholm County" },
+          { "id": 3, "sv": "Uppsala län", "en": "Uppsala County" }
+        ],
+        "descriptions": [
+          {
+            "title": {
+              "sv": "Händelsebeskrivning",
+              "en": "Description of incident",
+              "code": "INCIDENT"
+            },
+            "text": {
+              "sv": "TESTMEDDELANDE Stor risk för att gräsbrand uppstår och lätt sprids i torrt fjolårsgräs. Stor försiktighet bör iakttas vid eldning utomhus.",
+              "en": "TEST PLEASE DISREGARD High risk of grass fire occurring and spreading easily in dry last year's grass. Great care should be taken when lighting outdoors."
+            }
+          },
+          {
+            "title": {
+              "sv": "Hur kan det påverka mig",
+              "en": "What to expect",
+              "code": "AFFECT"
+            },
+            "text": {
+              "sv": "Stor risk för att gräsbrand uppstår och lätt sprids i torrt fjolårsgräs. \nStor försiktighet bör iakttas vid eldning utomhus.",
+              "en": "High risk for fires in grasslands, especially in areas with dead grass from the previous season.\nTake great care when lighting fires outside."
+            }
+          },
+          {
+            "title": { "sv": "Var", "en": "Where", "code": "WHERE" },
+            "text": {
+              "sv": "TEST  Södermanlands, Stockholms och Uppsala län från området kring Eskilstuna och upp till området kring Uppsala och ned mot Stockholm.",
+              "en": "TEST The counties of Södermanland, Stockholm and Uppsala from the area around Eskilstuna and up to the area around Uppsala and down towards Stockholm."
+            }
+          }
+        ],
+        "area": {
+          "type": "Feature",
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [16.75415, 59.316375],
+                [17.852783, 59.30516],
+                [17.336426, 59.78958],
+                [16.75415, 59.316375]
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "normalProbability": true,
+    "event": {
+      "sv": "Höga flöden",
+      "en": "High water discharge",
+      "code": "HIGH_FLOW",
+      "mhoClassification": {
+        "sv": "Hydrologi",
+        "en": "Hydrology",
+        "code": "HYD"
+      }
+    },
+    "descriptions": [],
+    "warningAreas": [
+      {
+        "id": 6,
+        "approximateStart": "2021-09-16T11:36:00.000Z",
+        "published": "2021-09-16T12:12:50.995Z",
+        "normalProbability": true,
+        "areaName": { "sv": "TEST Byälven", "en": "TEST Byälven" },
+        "warningLevel": { "sv": "Gul", "en": "Yellow", "code": "YELLOW" },
+        "eventDescription": {
+          "sv": "Höga flöden",
+          "en": "High water discharge",
+          "code": "HIGH_FLOW"
+        },
+        "affectedAreas": [
+          { "id": 6, "sv": "Jönköpings län", "en": "Jönköping County" },
+          { "id": 8, "sv": "Kalmar län", "en": "Kalmar County" }
+        ],
+        "descriptions": [
+          {
+            "title": {
+              "sv": "Händelsebeskrivning",
+              "en": "Description of incident",
+              "code": "INCIDENT"
+            },
+            "text": {
+              "sv": "TEST Extremt höga flöden efter den senaste tidens regn.",
+              "en": "TEST Extremely high flows due to large amounts of rain."
+            }
+          },
+          {
+            "title": {
+              "sv": "Hur kan det påverka mig",
+              "en": "What to expect",
+              "code": "AFFECT"
+            },
+            "text": {
+              "sv": "TEST Extremt höga strömhastigheter i vattendragen.\nFlöden som uppstår i genomsnitt vart 50:e år eller mer sällan.",
+              "en": "TEST Extremely fast flowing water in rivers and smaller watercourses.\nFlows that occur every 50th year on average, or less."
+            }
+          },
+          {
+            "title": {
+              "sv": "Kommentar",
+              "en": "Comments",
+              "code": "COMMENTS"
+            },
+            "text": {
+              "sv": "TEST Osäkert på grund av regleringar.",
+              "en": "TEST Uncertain due to regulation"
+            }
+          },
+          {
+            "title": { "sv": "Var", "en": "Where", "code": "WHERE" },
+            "text": {
+              "sv": "TEST Byälven nedströms Glafsfjorden",
+              "en": "TEST River Byälven downstream Glafsfjorden"
+            }
+          }
+        ],
+        "area": {
+          "type": "FeatureCollection",
+          "features": [
+            {
+              "type": "Feature",
+              "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                  [15.309225, 57.403349],
+                  [15.70138, 57.398915],
+                  [15.920149, 57.245861],
+                  [16.085649, 57.130085]
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "areaName": { "sv": "TEST Vänern", "en": "TEST Lake Vänern" },
+    "normalProbability": true,
+    "event": {
+      "sv": "Översvämning",
+      "en": "Flooding",
+      "code": "FLOODING",
+      "mhoClassification": {
+        "sv": "Hydrologi",
+        "en": "Hydrology",
+        "code": "HYD"
+      }
+    },
+    "descriptions": [
+      {
+        "title": {
+          "sv": "Händelsebeskrivning",
+          "en": "Description of incident",
+          "code": "INCIDENT"
+        },
+        "text": {
+          "sv": "TESTMEDDELANDE Översvämningar förväntas kommande dagarna mellan Näs bruk och Gysinge i samband med snösmältning.",
+          "en": "TEST PLEASE DISREGARD Flooding caused by snowmelt is expected the coming days between Näs bruk and Gysinge."
+        }
+      },
+      {
+        "title": { "sv": "Var", "en": "Where", "code": "WHERE" },
+        "text": {
+          "sv": "TEST Dalälven mellan Näs bruk och Gysinge",
+          "en": "TEST River Dalälven between Näs bruk and Gysinge"
+        }
+      },
+      {
+        "title": {
+          "sv": "Hur kan det påverka mig",
+          "en": "What to expect",
+          "code": "AFFECT"
+        },
+        "text": {
+          "sv": "TEST Översvämning av regionalt viktiga och mindre vägar.\\nTEST Översvämning av permanentbostäder.\\nTEST Översvämning av fritidshus.\\nTEST Översvämning av jordbruksområden.",
+          "en": "TEST Flooding of regional and local road infrastructure.\\nTEST Flooding of houses used for residential housing or commercial businesses.\\nTEST Flooding of houses that are not used for residential housing or commercial businesses. These can include summer houses, garages, sheds and agricultural buildings.\\nTEST Flooding of agricultural land."
+        }
+      }
+    ],
+    "warningAreas": [
+      {
+        "id": 54,
+        "approximateStart": "2021-09-16T22:00:00.000Z",
+        "approximateEnd": "2021-09-17T22:00:00.000Z",
+        "published": "2021-09-16T12:56:49.033Z",
+        "normalProbability": true,
+        "areaName": { "sv": "Essunga kommun", "en": "Essunga municipality" },
+        "warningLevel": { "sv": "Orange", "en": "Orange", "code": "ORANGE" },
+        "eventDescription": {
+          "sv": "Översvämning",
+          "en": "Flooding",
+          "code": "FLOODING"
+        },
+        "affectedAreas": [
+          {
+            "id": 14,
+            "sv": "Västra Götalands län",
+            "en": "Västra Götaland County"
+          }
+        ],
+        "descriptions": [
+          {
+            "title": {
+              "sv": "Vad händer",
+              "en": "What happens",
+              "code": "HAPPENS"
+            },
+            "text": {
+              "sv": "Översvämning av regionalt viktiga vägar\nÖversvämning av mindre vägar",
+              "en": "Flooding of regional road infrastructure\nFlooding of local road infrastructure"
+            }
+          }
+        ],
+        "area": {
+          "type": "Feature",
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [12.80222259174195, 58.28964987510611],
+                [12.810328446528846, 58.29652740979712],
+                [12.827375241329335, 58.29681823412965],
+                [12.829710680662497, 58.25867359966897],
+                [12.804168046395064, 58.25823715820963],
+                [12.80222259174195, 58.28964987510611]
+              ]
+            ]
+          },
+          "properties": {
+            "dvoid": 10803,
+            "baroid": 216,
+            "baroNameEn": "Lake Vänern",
+            "baroNameSv": "Vänern"
+          }
+        }
+      },
+      {
+        "id": 55,
+        "approximateStart": "2021-09-16T22:00:00.000Z",
+        "approximateEnd": "2021-09-17T22:00:00.000Z",
+        "published": "2021-09-16T12:56:49.033Z",
+        "normalProbability": true,
+        "areaName": { "sv": "Vara kommun", "en": "Vara municipality" },
+        "warningLevel": { "sv": "Orange", "en": "Orange", "code": "ORANGE" },
+        "eventDescription": {
+          "sv": "Översvämning",
+          "en": "Flooding",
+          "code": "FLOODING"
+        },
+        "affectedAreas": [
+          {
+            "id": 14,
+            "sv": "Västra Götalands län",
+            "en": "Västra Götaland County"
+          }
+        ],
+        "descriptions": [
+          {
+            "title": {
+              "sv": "Vad händer",
+              "en": "What happens",
+              "code": "HAPPENS"
+            },
+            "text": {
+              "sv": "Risk för påverkan på tågtrafik på grund av översvämning nära järnvägen (Älvsborgsbanan).",
+              "en": "Risk of disruptions to rail traffic due to flooding close to rail infrastructure (Älvsborgsbanan)."
+            }
+          }
+        ],
+        "area": {
+          "type": "Feature",
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [12.80222259174195, 58.28964987510611],
+                [12.776658125737114, 58.28920779313419],
+                [12.774685929680938, 58.32061977407824],
+                [12.800133615446374, 58.32330613958539],
+                [12.808663356245237, 58.32345255636583],
+                [12.810328446528846, 58.29652740979712],
+                [12.80222259174195, 58.28964987510611]
+              ]
+            ]
+          },
+          "properties": {
+            "dvoid": 10804,
+            "baroid": 216,
+            "baroNameEn": "Lake Vänern",
+            "baroNameSv": "Vänern"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": 948,
+    "normalProbability": true,
+    "event": {
+      "sv": "Risk för vattenbrist",
+      "en": "Risk for water shortage",
+      "code": "WATER_SHORTAGE",
+      "mhoClassification": {
+        "sv": "Hydrologi",
+        "en": "Hydrology",
+        "code": "HYD"
+      }
+    },
+    "descriptions": [],
+    "warningAreas": [
+      {
+        "id": 2138,
+        "approximateStart": "2025-02-17T23:00:00.000Z",
+        "published": "2025-02-18T13:02:59.212Z",
+        "normalProbability": true,
+        "pushNotice": true,
+        "areaName": {
+          "sv": "Östergötlands län"
+        },
+        "warningLevel": {
+          "sv": "Meddelande",
+          "en": "Message",
+          "code": "MESSAGE"
+        },
+        "eventDescription": {
+          "sv": "Risk för vattenbrist - Grundvatten och vattendrag",
+          "en": "Risk for water shortage - Groundwater and watercourses",
+          "code": "WATERCOURSES_GROUNDWATER_MINOR_MAJOR"
+        },
+        "affectedAreas": [
+          {
+            "id": 5,
+            "sv": "Östergötlands län",
+            "en": "Östergötland County"
+          }
+        ],
+        "descriptions": [
+          {
+            "title": {
+              "sv": "Händelsebeskrivning",
+              "en": "Description of incident",
+              "code": "INCIDENT"
+            },
+            "text": {
+              "sv": "TEST - Låga flöden i Motalaström och låga nivåer för grundvatten - små och stora magasin.",
+              "en": "TEST - Low flow in river Motalaström and low groundwater levels in minor and major groundwater reservoirs."
+            }
+          },
+          {
+            "title": {
+              "sv": "Vad ska jag tänka på?",
+              "en": "What should I think About",
+              "code": "AFFECT"
+            },
+            "text": {
+              "sv": "Verksamheter och hushåll med enskilt vatten från vattendrag bör vara vaksamma på att låga vattennivåer kan begränsa uttagsmängderna och försämra vattenkvaliteten.\nDu som använder kommunalt vatten bör vara uppmärksam på att kommunen kan utfärda restriktioner och uppmana till vattenbesparande åtgärder.\nDu som har enskilt vatten från egen eller delad brunn bör vara sparsam med vattenförbrukningen eftersom låga grundvattennivåer kan minska uttagskapaciteten och försämra vattenkvaliteten.\nLåga vattennivåer kan ha negativ påverkan på växt- och djurliv inom jordbruket och i naturen.",
+              "en": "Businesses and households with private water from lakes or rivers should be aware that low water levels may limit the amount of water withdrawn and degrade water quality.\nUsers of municipal water should be aware that the municipality may impose restrictions and encourage water-saving measures.\nThose receiving water from private or shared wells should be considerate of their water consumption, as low groundwater levels may reduce abstraction capacity and deteriorate water quality.\nLow water levels may have a negative impact on plant and animal life in agriculture and in nature."
+            }
+          }
+        ],
+        "area": {
+          "crs": {
+            "type": "name",
+            "properties": {
+              "name": "EPSG:4326"
+            }
+          },
+          "type": "Feature",
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [14.7675, 58.63127],
+                [14.77893, 58.64599],
+                [14.81057, 58.66605],
+                [14.87914, 58.68393],
+                [14.93659, 58.69889],
+                [15.12604, 58.79629],
+                [15.31076, 58.85385],
+                [15.40625, 58.8323],
+                [15.48873, 58.8422],
+                [15.55819, 58.88356],
+                [15.58453, 58.91732],
+                [15.56776, 58.94348],
+                [15.59122, 58.9629],
+                [15.68674, 58.98192],
+                [15.68634, 58.98216],
+                [15.80346, 59.00664],
+                [15.94757, 58.96921],
+                [16.15797, 58.87784],
+                [16.29416, 58.79952],
+                [16.35612, 58.73423],
+                [16.61741, 58.69131],
+                [16.79157, 58.62282],
+                [16.75545, 58.62507],
+                [16.59222, 58.63774],
+                [16.37959, 58.66319],
+                [16.25583, 58.66578],
+                [16.21712, 58.6326],
+                [16.22291, 58.60183],
+                [16.35698, 58.62504],
+                [16.42351, 58.5965],
+                [16.43331, 58.62466],
+                [16.55449, 58.62499],
+                [16.7665, 58.60317],
+                [16.85986, 58.58771],
+                [16.9169, 58.57374],
+                [16.97573, 58.54859],
+                [17.01138, 58.49824],
+                [17.01316, 58.45622],
+                [17.00782, 58.39357],
+                [17.02208, 58.34486],
+                [17.02208, 58.28765],
+                [17.00603, 58.22563],
+                [16.9383, 58.16539],
+                [16.86306, 58.12252],
+                [16.85595, 58.10326],
+                [16.83026, 58.07847],
+                [16.81059, 58.05514],
+                [16.81337, 58.05049],
+                [16.80718, 58.04187],
+                [16.7947, 58.02952],
+                [16.78858, 58.02502],
+                [16.78591, 58.01025],
+                [16.76075, 57.99788],
+                [16.71148, 57.99795],
+                [16.71105, 57.99769],
+                [16.57453, 58.08521],
+                [16.40011, 58.10847],
+                [16.13759, 58.09387],
+                [16.02775, 58.05927],
+                [16.07061, 58.00467],
+                [16.07341, 57.96866],
+                [16.03617, 57.95122],
+                [16.02952, 57.92545],
+                [16.05346, 57.89133],
+                [16.03465, 57.85652],
+                [15.97309, 57.82103],
+                [15.8565, 57.81594],
+                [15.68489, 57.84124],
+                [15.55458, 57.81664],
+                [15.42105, 57.70488],
+                [15.20153, 57.71345],
+                [15.09486, 57.7636],
+                [15.02786, 57.85818],
+                [15.01616, 57.92884],
+                [15.05975, 57.97557],
+                [15.05745, 58.03619],
+                [15.00926, 58.11072],
+                [14.96169, 58.13228],
+                [14.91474, 58.10088],
+                [14.80354, 58.09196],
+                [14.54488, 58.11675],
+                [14.46899, 58.13067],
+                [14.41671, 58.18724],
+                [14.54378, 58.38008],
+                [14.68325, 58.52254],
+                [14.7675, 58.63127]
+              ]
+            ]
+          },
+          "properties": {
+            "en": "Östergötland County",
+            "id": 5,
+            "sv": "Östergötlands län",
+            "code": "SWE_COUNTIES"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "normalProbability": true,
+    "event": {
+      "sv": "Högt vattenstånd",
+      "en": "High sea level",
+      "code": "HIGH_SEALEVEL",
+      "mhoClassification": {
+        "sv": "Oceanografi",
+        "en": "Oceanography",
+        "code": "OCE"
+      }
+    },
+    "descriptions": [],
+    "warningAreas": [
+      {
+        "id": 57,
+        "approximateStart": "2021-09-20T08:00:00.000Z",
+        "approximateEnd": "2021-09-24T08:00:00.000Z",
+        "published": "2021-09-20T08:51:42.240Z",
+        "normalProbability": true,
+        "warningLevel": { "sv": "Gul", "en": "Yellow", "code": "YELLOW" },
+        "eventDescription": {
+          "sv": "Högt vattenstånd",
+          "en": "High sea level",
+          "code": "HIGH_SEALEVEL"
+        },
+        "affectedAreas": [
+          { "id": 13, "sv": "Hallands län", "en": "Halland County" }
+        ],
+        "descriptions": [
+          {
+            "title": {
+              "sv": "Vad händer",
+              "en": "What happens",
+              "code": "HAPPENS"
+            },
+            "text": {
+              "sv": "TEST Vattenståndet stiger under torsdag och kulminerar sent på kvällen mellan 90 och 110 cm. Främst i Apelviken kan vattenståndet bli något högre. Angiven nivå i RH 2000 motsvarar ca 85-115 cm över årets medelvattenstånd i detta område.",
+              "en": "TEST The water level rises during Thursday and culminates late in the evening between 90 and 110 cm. Especially in Apelviken, the water level can be slightly higher. The stated level in RH 2000 corresponds to approximately 85-115 cm above this year's average water level in this area."
+            }
+          },
+          {
+            "title": {
+              "sv": "Händelsebeskrivning",
+              "en": "Description of incident",
+              "code": "INCIDENT"
+            },
+            "text": {
+              "sv": "TESTMEDDELANDE Risk för översvämningar längs kusten när vattenståndet stiger under torsdagen.",
+              "en": "TEST PLEASE DISREGARD Risk of flooding along the coast when the water level rises on Thursday."
+            }
+          },
+          {
+            "title": {
+              "sv": "Hur kan det påverka mig",
+              "en": "What to expect",
+              "code": "AFFECT"
+            },
+            "text": {
+              "sv": "TEST Risk att lågt liggande kajer, bryggor, vägar eller byggnader översvämmas.\nDen segelfria höjden under broar minskar, och förtöjda båtar eller fartyg kan skadas.\nKänsliga kuststräckor kan utsättas för erosionsskador. \nI isbelagda områden kan skador uppstå på t.ex isvägar eller på byggnader och konstruktioner vid strandkanten. Att vistas på isen nära kusten är riskabelt.",
+              "en": "TEST  Low lying wharfs, jetties, roads or buildings may be exposed to flooding.\nVertical clearance under brigdes decreases, and moored vessels may be damaged.\nVulnerable coastal areas may suffer damage from erosion\nIn sea ice covered areas, damage may occur on ice roads, buildings and constructions at the shoreline. Sea ice close to shore may not be not safe to walk on."
+            }
+          },
+          {
+            "title": {
+              "sv": "Kommentar",
+              "en": "Comments",
+              "code": "COMMENTS"
+            },
+            "text": {
+              "sv": "TEST Det finns osäkerheter i hur kraftig vinden kan bli över Kattegatt. Kraftigare vindar kan leda till att vattenståndet blir högre i de södra delarna.",
+              "en": "TEST There are uncertainties in how strong the wind can be over the Kattegat. Stronger winds can lead to higher water levels in the southern parts."
+            }
+          },
+          {
+            "title": { "sv": "Var", "en": "Where", "code": "WHERE" },
+            "text": {
+              "sv": "TEST Från Varberg till Träslövsläge",
+              "en": "TEST Från Varberg till Träslövsläge"
+            }
+          }
+        ],
+        "area": {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [12.254904823582532, 57.06149848097417],
+              [12.24023, 57.09664],
+              [12.24096907473607, 57.10173140373737]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "normalProbability": true,
+    "event": {
+      "sv": "Höga temperaturer",
+      "en": "High temperatures",
+      "code": "HIGH_TEMPERATURES",
+      "mhoClassification": {
+        "sv": "Meteorologi",
+        "en": "Meteorology",
+        "code": "MET"
+      }
+    },
+    "descriptions": [],
+    "warningAreas": [
+      {
+        "id": 58,
+        "approximateStart": "2021-09-20T08:00:00.000Z",
+        "approximateEnd": "2021-09-24T08:00:00.000Z",
+        "published": "2021-09-20T08:57:55.413Z",
+        "normalProbability": true,
+        "areaName": {
+          "sv": "Östergötlands län, Södermanlands län, Örebro län",
+          "en": "Östergötland County, Södermanland County, Örebro County"
+        },
+        "warningLevel": {
+          "sv": "Meddelande",
+          "en": "Message",
+          "code": "MESSAGE"
+        },
+        "eventDescription": {
+          "sv": "Höga temperaturer",
+          "en": "High temperatures",
+          "code": "HIGH_TEMPERATURES"
+        },
+        "affectedAreas": [
+          { "id": 5, "sv": "Östergötlands län", "en": "Östergötland County" },
+          { "id": 4, "sv": "Södermanlands län", "en": "Södermanland County" },
+          { "id": 18, "sv": "Örebro län", "en": "Örebro County" }
+        ],
+        "descriptions": [
+          {
+            "title": {
+              "sv": "Vad händer",
+              "en": "What happens",
+              "code": "HAPPENS"
+            },
+            "text": {
+              "sv": "TEST Den maximala dagstemperaturen väntas bli 26 grader eller högre fram till början av nästa vecka.",
+              "en": "TEST The maximum daytime temperature is expected to be 26 degrees or higher until the beginning of next week."
+            }
+          },
+          {
+            "title": {
+              "sv": "Händelsebeskrivning",
+              "en": "Description of incident",
+              "code": "INCIDENT"
+            },
+            "text": {
+              "sv": "TEST Under slutet av veckan strömmar varm luft in över södra Sverige. I östra Götaland och östra Svealand väntas höga dagstemperaturer under flera dagar framöver. Det kan ge ökad påfrestning på kroppen och problem för framför allt riskgrupper",
+              "en": "TEST At the end of the week, warm air flows in over southern Sweden. In eastern Götaland and eastern Svealand, high daytime temperatures are expected for several days to come. It can cause increased strain on the body and problems, especially for risk groups"
+            }
+          },
+          {
+            "title": {
+              "sv": "Hur kan det påverka mig",
+              "en": "What to expect",
+              "code": "AFFECT"
+            },
+            "text": {
+              "sv": "TEST Stor ökad påfrestning på kroppen vilket kan ge problem för framförallt riskgrupper.",
+              "en": "TEST Large increased stress on the body, which can cause problems, especially for risk groups."
+            }
+          },
+          {
+            "title": { "sv": "Var", "en": "Where", "code": "WHERE" },
+            "text": {
+              "sv": "TEST Södra delarna av Örebro- och Södermanlandslän samt norra delen av Östergötlandslän.",
+              "en": "TEST The southern parts of Örebro and Södermanland counties and the northern part of Östergötland counties."
+            }
+          }
+        ],
+        "area": {
+          "type": "Feature",
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [15.205078, 59.023595],
+                [15.776367, 58.596887],
+                [16.237793, 59.080094],
+                [15.205078, 59.023595]
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  }
+]

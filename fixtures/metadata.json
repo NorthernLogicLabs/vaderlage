@@ -1,0 +1,29 @@
+{
+    "key": "metadata",
+    "title": "SMHI Impact Based Weather Warnings Download, metadata",
+    "summary": "Download warnings and metadata. Get CAP warnings as RSS.",
+    "all": {
+        "type": "application/json",
+        "href": "https://opendata-download-warnings.smhi.se/ibww/api/version/1/metadata/all.json"
+    },
+    "area": {
+        "type": "application/json",
+        "href": "https://opendata-download-warnings.smhi.se/ibww/api/version/1/metadata/area.json"
+    },
+    "events": {
+        "type": "application/json",
+        "href": "https://opendata-download-warnings.smhi.se/ibww/api/version/1/metadata/events.json"
+    },
+    "warninglevels": {
+        "type": "application/json",
+        "href": "https://opendata-download-warnings.smhi.se/ibww/api/version/1/metadata/warninglevels.json"
+    },
+    "descriptionTitles": {
+        "type": "application/json",
+        "href": "https://opendata-download-warnings.smhi.se/ibww/api/version/1/metadata/descriptionTitles.json"
+    },
+    "eventDescriptions": {
+        "type": "application/json",
+        "href": "https://opendata-download-warnings.smhi.se/ibww/api/version/1/metadata/eventDescriptions.json"
+    }
+}
