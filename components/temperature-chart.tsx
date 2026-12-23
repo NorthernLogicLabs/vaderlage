@@ -131,7 +131,7 @@ export default function TemperatureChart({
                   dataKey="temperature"
                   connectNulls={false}
                   isAnimationActive={false}
-                  stroke="#076580"
+                  stroke="#285d4f"
                   strokeWidth={2.5}
                   dot={{ r: 3, fill: "white", strokeWidth: 2 }}
                   activeDot={false}

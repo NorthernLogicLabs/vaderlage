@@ -250,11 +250,9 @@ export default function WeatherApp(): React.JSX.Element {
       </a>
       <header className={styles.header}>
         <Link href="/" className={styles.brand}>
-          <span className={styles.brandIcon}>
-            <Cloud size={25} />
-          </span>
+          <span className={styles.brandIcon} aria-hidden="true" />
           <span>
-            Väderläge<span className={styles.brandSub}>WEATHER & WARNINGS</span>
+            Väderläge<span className={styles.brandSub}>Northern Logic Labs</span>
           </span>
         </Link>
         <div className={styles.headerRight}>
@@ -881,11 +879,12 @@ export default function WeatherApp(): React.JSX.Element {
       </main>
       <footer className={styles.footer}>
         <div>
-          <strong>Väderläge</strong>
+          <span className={styles.wordmark} role="img" aria-label="Northern Logic Labs" />
+          <strong>Secure by design. Driven by curiosity.</strong>
           <p>
             {t(
-              "Version 0.3.0 · Fristående vädertjänst. Inte en officiell SMHI-tjänst.",
-              "Version 0.3.0 · Independent weather app. Not an official SMHI service.",
+              "Version 0.3.1 · Fristående vädertjänst. Inte en officiell SMHI-tjänst.",
+              "Version 0.3.1 · Independent weather app. Not an official SMHI service.",
             )}
           </p>
         </div>

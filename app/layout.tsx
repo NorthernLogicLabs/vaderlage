@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Väderläge | Weather and warnings",
+  title: "Väderläge | Northern Logic Labs",
   description:
     "Weather forecasts and official warnings for Sweden. Data from SMHI.",
   icons: {
