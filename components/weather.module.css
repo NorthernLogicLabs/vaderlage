@@ -2,14 +2,17 @@
   max-width: 1240px;
   margin: auto;
   padding: 0 40px;
-  color: #153542;
+  color: #10273e;
 }
 .header {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  min-height: 106px;
-  border-bottom: 1px solid #d8e0e3;
+  min-height: 82px;
+  background: #081b31;
+  color: #fff;
+  box-shadow: 0 0 0 100vmax #081b31;
+  clip-path: inset(0 -100vmax);
 }
 .brand {
   display: flex;
@@ -22,20 +25,16 @@
   letter-spacing: -0.8px;
 }
 .brandIcon {
-  display: grid;
-  place-items: center;
-  background: #183e50;
-  color: white;
-  width: 46px;
-  height: 46px;
-  border-radius: 14px;
+  width: 44px;
+  height: 44px;
+  background: url("/favicon.svg") center / contain no-repeat;
 }
 .brandSub {
   display: block;
-  font-size: 10px;
-  letter-spacing: 1.8px;
-  font-weight: 600;
-  margin-top: 1px;
+  line-height: 1.4;
+  letter-spacing: 0.5px;
+  font-weight: 500;
+  color: #d3dedc;
 }
 .headerRight {
   display: flex;
@@ -45,24 +44,25 @@
 .sourceTag {
   font-size: 11px;
   letter-spacing: 1.3px;
-  color: #54717c;
+  color: #d3dedc;
 }
 .language {
   display: flex;
-  border: 1px solid #ccd8de;
+  border: 1px solid #748394;
   border-radius: 8px;
   padding: 3px;
   gap: 2px;
 }
 .language button {
-  font-size: 12px;
+  color: inherit;
+  font-size: 14px;
   border: 0;
   background: none;
   padding: 6px 10px;
 }
 .language button[aria-pressed="true"] {
-  background: #183e50;
-  color: white;
+  background: #f7f7f3;
+  color: #081b31;
   border-radius: 5px;
 }
 .intro {
@@ -76,7 +76,7 @@
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 1.8px;
-  color: #54757e;
+  color: #285d4f;
   margin: 0 0 12px;
 }
 .intro h1 {
@@ -120,7 +120,7 @@
   font-size: 10px;
   letter-spacing: 1px;
   font-weight: 700;
-  color: #64818b;
+  color: #455e56;
   margin-bottom: 5px;
 }
 .locationBar > form {
@@ -143,8 +143,8 @@
 }
 .searchRow button {
   border: 0;
-  background: #e7eff2;
-  color: #204959;
+  background: #285d4f;
+  color: #fff;
   border-radius: 5px;
   padding: 6px 15px;
 }
@@ -211,7 +211,7 @@
 }
 .utility nav .activeTab {
   color: #183e50;
-  border-bottom-color: #183e50;
+  border-bottom-color: #285d4f;
 }
 .utility nav span {
   margin-left: 7px;
@@ -293,7 +293,7 @@
 .forecastCard {
   padding: 30px;
   position: relative;
-  background: linear-gradient(145deg, #f7fbfd, #ecf3f7);
+  background: #fff;
 }
 .cardTop {
   display: flex;
@@ -687,8 +687,15 @@
   border-top: 1px solid #d7e2e6;
   padding: 27px 0 35px;
   font-size: 11px;
-  color: #6a7f89;
+  color: #485b63;
   line-height: 1.7;
+}
+.wordmark {
+  display: block;
+  width: min(230px, 100%);
+  aspect-ratio: 940 / 180;
+  background: url("/logo-on-light.png") left center / contain no-repeat;
+  margin: 0 0 8px -7px;
 }
 .footer strong {
   font-size: 16px;
@@ -737,6 +744,10 @@
 .shell button {
   cursor: pointer;
 }
+.shell .header :focus-visible {
+  outline: 3px solid white;
+  outline-offset: 3px;
+}
 .shell :focus-visible {
   outline: 3px solid #337e9c;
   outline-offset: 4px;
@@ -751,9 +762,14 @@
     padding: 0 20px;
   }
   .header {
-    min-height: 85px;
+    min-height: 76px;
+  }
+  .brandIcon {
+    width: 34px;
+    height: 34px;
   }
   .brand {
+    gap: 5px;
     font-size: 21px;
   }
   .sourceTag {
@@ -761,6 +777,9 @@
   }
   .headerRight {
     gap: 8px;
+  }
+  .language button {
+    padding: 7px;
   }
   .intro {
     padding: 30px 0 24px;
@@ -936,7 +955,7 @@
   padding: clamp(14px, 2.4vw, 28px);
   border: 1px solid #d7e2e6;
   border-radius: 14px;
-  background: linear-gradient(180deg, #fff, #f5fafb);
+  background: #fff;
 }
 .chartHeader {
   display: flex;
@@ -957,11 +976,11 @@
 }
 .range {
   font-variant-numeric: tabular-nums;
-  background: #e6f3f6;
+  background: #e4eee8;
   border-radius: 8px;
   padding: 9px 12px;
   margin: 0;
-  color: #144f64;
+  color: #214d41;
   font-size: 14px;
 }
 .plot {
@@ -976,7 +995,7 @@
 }
 
 .tableScroll tbody th.day {
-  background: #dceef2;
+  background: #e4eee8;
   color: #174855;
   font-weight: 650;
   padding-block: 10px;
